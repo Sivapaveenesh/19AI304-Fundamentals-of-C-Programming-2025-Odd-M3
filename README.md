@@ -27,8 +27,10 @@ To formulate a C program to convert a decimal number into its binary equivalent 
   Display the binary digits in reverse order (from i-1 down to 0).
 ### Step 8: 
    Stop
-# Program:
-# Output:
+# Program:<img width="537" height="643" alt="Screenshot 2026-12-19 011934" src="https://github.com/user-attachments/assets/fbb2df82-a983-451d-9968-4257d7fdaabd" />
+
+# Output:<img width="317" height="52" alt="Screenshot 2026-12-19 011958" src="https://github.com/user-attachments/assets/cc4182d7-1b38-4a4a-80aa-88182573a7e2" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -66,8 +68,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 - Print the saddle point value and its position.
 ### Step 9: 
   Stop
-# Program:
-# Output:
+# Program:<img width="930" height="807" alt="Screenshot 2026-12-19 012107" src="https://github.com/user-attachments/assets/f684594e-31a5-4a3f-b1f0-a088af1243de" />
+<img width="962" height="405" alt="Screenshot 2026-12-19 012121" src="https://github.com/user-attachments/assets/62ff5ea6-b334-417d-a097-6b2b8f21360b" />
+
+# Output:<img width="318" height="253" alt="Screenshot 2026-12-19 012232" src="https://github.com/user-attachments/assets/2d519244-e1db-4cbc-95b0-1fe38acf18e4" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -100,8 +105,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Print the reversed string.
 ### Step 10: 
   Stop
-# Program:
-# Output:
+# Program:<img width="672" height="600" alt="Screenshot 2026-12-19 012505" src="https://github.com/user-attachments/assets/77f5c32c-5491-4f65-ba34-0e622b275d97" />
+
+# Output:<img width="282" height="50" alt="Screenshot 2026-12-19 012509" src="https://github.com/user-attachments/assets/9b24d62a-d29a-4626-b7c4-8e4878f1bb2b" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -134,8 +141,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Repeat Step 6 for all characters.
 ### Step 8:
   Stop
-# Program:
-# Output:
+# Program:<img width="606" height="750" alt="Screenshot 2026-12-19 012628" src="https://github.com/user-attachments/assets/24e6dc3e-3eba-4ba5-89c6-81dfb4c78acf" />
+
+# Output:<img width="262" height="115" alt="Screenshot 2026-12-19 012804" src="https://github.com/user-attachments/assets/f6d59c87-ddcb-4b23-a739-0e59ccaece44" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -168,8 +177,11 @@ Thus, the program was implemented and executed successfully, and the required ou
   Print all words that are not marked as duplicates.
 ### Step 8: 
   Stop
-# Program:
-# Output:
+# Program:<img width="752" height="827" alt="Screenshot 2026-12-19 012938" src="https://github.com/user-attachments/assets/571d20b0-fe0f-4c45-94f2-c2bc40197715" />
+<img width="553" height="130" alt="Screenshot 2026-12-19 012947" src="https://github.com/user-attachments/assets/4623ad09-3f5b-40b2-9aa4-37170b3dba2a" />
+
+# Output:<img width="435" height="82" alt="Screenshot 2026-12-19 013008" src="https://github.com/user-attachments/assets/45d41529-425e-4c34-8bec-2999c48ef761" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
